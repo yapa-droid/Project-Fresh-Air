@@ -10,21 +10,19 @@ Keep `model.joblib`, `predict.py`, the `src` folder, and `requirements.txt` toge
 
 The CSV must include `time` and `co2` columns. Time values should be in UTC, and CO₂ values should be in ppm. The script uses the latest valid CO₂ reading.
 
-## Run the prototype
-
-Run the two commands for your operating system from the project folder.
-
-
 ## Before you start
 
-Install Python 3.14 if it is not already on your computer. Download it from the official [Python website](https://www.python.org/downloads/), then follow the installer instructions for your operating system.
+Install Python 3.14 if Python is not already installed. Download it from the official [Python website](https://www.python.org/downloads/).
 
-To check that Python is installed, open PowerShell (Windows) or Terminal (macOS/Linux) and enter:
+Check that Python is available by opening PowerShell or Terminal and entering the command for your system:
 
 - Windows: `py --version`
-- macOS or Linux: `python3 --version`
+- JupyterHub/Linux: `python --version`
+- macOS: `python3 --version`
 
-Continue once the command displays a Python version.
+## Run the prototype
+
+Open PowerShell or Terminal in the project folder. Run the two commands for your system.
 
 ### Windows (PowerShell)
 
@@ -33,7 +31,14 @@ py -m pip install -r requirements.txt
 py predict.py --input new_data.csv
 ```
 
-### macOS or Linux
+### JupyterHub or Linux
+
+```bash
+python -m pip install -r requirements.txt
+python predict.py --input new_data.csv
+```
+
+### macOS
 
 ```bash
 python3 -m pip install -r requirements.txt
